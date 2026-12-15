@@ -25,4 +25,4 @@ Industrial systems for one of Brazil's largest furniture manufacturers.
 <img src="https://skillicons.dev/icons?i=py,ts,react,nextjs,fastapi,nodejs,postgres,redis,docker,kubernetes,linux,nginx,githubactions,cloudflare" alt="Python, TypeScript, React, Next.js, FastAPI, Node.js, PostgreSQL, Redis, Docker, Kubernetes, Linux, Nginx, GitHub Actions, Cloudflare" height="28">
 
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/juandalvit/) · [dalvit.dev](https://dalvit.dev) · [eng3.flexibase@gmail.com](mailto:eng3.flexibase@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/juandalvit/) · [virtuaw.com](https://virtuaw.com) · [eng3.flexibase@gmail.com](mailto:eng3.flexibase@gmail.com)
