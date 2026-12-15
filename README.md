@@ -16,10 +16,13 @@ Industrial systems for one of Brazil's largest furniture manufacturers.
 | **PMC** | Project portfolio with scoring matrix, 5W2H and formal approval flow |
 | **SGI** | Industrial KPI dashboard behind the central SSO |
 
-### Stack
-[![Stack](https://skillicons.dev/icons?i=py,ts,react,nextjs,fastapi,nodejs,postgres,redis,docker,kubernetes,linux,nginx,githubactions,cloudflare)](#)
+### AI engineering
+- **LLMs in production:** Claude, GPT, Gemini and DeepSeek behind real business flows, with local inference via Ollama and Hugging Face when data can't leave the building
+- **Agents & tool use:** MCP servers that expose internal systems (ERP, SSO, ops) to agents through typed, validated contracts
+- **Orchestration:** LangChain pipelines and n8n automations, where every agent action has a defined failure mode and a log
 
-**AI:** Claude · MCP · LangChain · Ollama · n8n
+### Stack
+<img src="https://skillicons.dev/icons?i=py,ts,react,nextjs,fastapi,nodejs,postgres,redis,docker,kubernetes,linux,nginx,githubactions,cloudflare" alt="Python, TypeScript, React, Next.js, FastAPI, Node.js, PostgreSQL, Redis, Docker, Kubernetes, Linux, Nginx, GitHub Actions, Cloudflare" height="28">
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/juandalvit/) · [dalvit.dev](https://dalvit.dev) · [eng3.flexibase@gmail.com](mailto:eng3.flexibase@gmail.com)
